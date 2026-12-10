@@ -1,0 +1,239 @@
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      min-height: 100vh;
+      background: linear-gradient(135deg, #1a0b1c 0%, #2d132c 45%, #4a154b 100%);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+      color: #fff;
+      overflow-x: hidden;
+      position: relative;
+    }
+
+    /* Floating ambient circles */
+    .bg-glow {
+      position: fixed;
+      width: 300px;
+      height: 300px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(255, 77, 109, 0.25) 0%, transparent 70%);
+      z-index: 0;
+      pointer-events: none;
+    }
+    .glow-1 { top: -60px; left: -60px; }
+    .glow-2 { bottom: -60px; right: -60px; }
+
+    /* Glassmorphism Card */
+    .card {
+      position: relative;
+      z-index: 1;
+      width: 100%;
+      max-width: 480px;
+      background: rgba(255, 255, 255, 0.08);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      border-radius: 24px;
+      padding: 36px 28px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+      text-align: center;
+      transition: all 0.5s ease;
+    }
+
+    .hidden {
+      display: none !important;
+    }
+
+    /* Lock Screen */
+    .lock-icon {
+      font-size: 42px;
+      margin-bottom: 12px;
+      display: inline-block;
+      animation: pulse 2s infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.1); }
+    }
+
+    h2 {
+      font-size: 1.5rem;
+      font-weight: 600;
+      margin-bottom: 8px;
+      color: #ffe5ec;
+    }
+
+    .subtitle {
+      font-size: 0.9rem;
+      color: #e0b1cb;
+      margin-bottom: 24px;
+    }
+
+    input[type="password"] {
+      width: 100%;
+      padding: 14px 18px;
+      border-radius: 14px;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      background: rgba(255, 255, 255, 0.1);
+      color: #fff;
+      font-size: 1rem;
+      outline: none;
+      text-align: center;
+      letter-spacing: 2px;
+      margin-bottom: 16px;
+      transition: border-color 0.3s;
+    }
+
+    input[type="password"]::placeholder {
+      letter-spacing: normal;
+      color: rgba(255, 255, 255, 0.5);
+    }
+
+    input[type="password"]:focus {
+      border-color: #ff4d6d;
+    }
+
+    .btn {
+      width: 100%;
+      padding: 14px;
+      border: none;
+      border-radius: 14px;
+      font-size: 1rem;
+      font-weight: 500;
+      cursor: pointer;
+      transition: transform 0.2s, box-shadow 0.2s, background 0.3s;
+    }
+
+    .btn:active {
+      transform: scale(0.98);
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, #ff4d6d, #c9184a);
+      color: #fff;
+      box-shadow: 0 8px 20px rgba(255, 77, 109, 0.35);
+    }
+
+    .btn-primary:hover {
+      box-shadow: 0 10px 25px rgba(255, 77, 109, 0.55);
+    }
+
+    .error-msg {
+      color: #ff8fa3;
+      font-size: 0.85rem;
+      margin-top: 12px;
+      min-height: 20px;
+    }
+
+    /* Letter Section */
+    .letter-card {
+      max-width: 560px;
+      text-align: left;
+      animation: fadeIn 0.8s ease forwards;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(18px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .letter-header {
+      font-family: 'Dancing Script', cursive;
+      font-size: 2.2rem;
+      color: #ffccd5;
+      margin-bottom: 18px;
+      text-align: center;
+    }
+
+    .letter-body {
+      font-family: 'Dancing Script', cursive;
+      font-size: 0.96rem;
+      line-height: 1.8;
+      color: #f8edeb;
+      background: rgba(0, 0, 0, 0.2);
+      padding: 22px;
+      border-radius: 16px;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      margin-bottom: 24px;
+      white-space: pre-line;
+    }
+
+    .question-box {
+      text-align: center;
+    }
+
+    .question-text {
+      font-size: 1.05rem;
+      font-weight: 500;
+      color: #ffe5ec;
+      margin-bottom: 16px;
+    }
+
+    .btn-group {
+      display: flex;
+      gap: 14px;
+    }
+
+    .btn-yes {
+      background: linear-gradient(135deg, #ff4d6d, #ff758f);
+      color: #fff;
+      box-shadow: 0 6px 18px rgba(255, 77, 109, 0.35);
+    }
+
+    .btn-no {
+      background: rgba(255, 255, 255, 0.12);
+      color: #f8edeb;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+    }
+
+    .btn-no:hover {
+      background: rgba(255, 255, 255, 0.2);
+    }
+
+    /* Response Result Screen */
+    .result-box {
+      text-align: center;
+      padding: 15px 0;
+      animation: fadeIn 0.6s ease forwards;
+    }
+
+    .result-emoji {
+      font-size: 48px;
+      margin-bottom: 12px;
+    }
+
+    .result-title {
+      font-size: 1.35rem;
+      font-weight: 600;
+      color: #ffe5ec;
+      margin-bottom: 8px;
+    }
+
+    .result-desc {
+      font-size: 0.92rem;
+      color: #e0b1cb;
+      line-height: 1.6;
+    }
+
+    /* Floating Hearts */
+    .heart {
+      position: fixed;
+      bottom: -20px;
+      font-size: 20px;
+      animation: floatUp 4s linear forwards;
+      pointer-events: none;
+      z-index: 99;
+    }
+
+    @keyframes floatUp {
+      0% { transform: translateY(0) scale(1); opacity: 1; }
+      100% { transform: translateY(-105vh) scale(1.4); opacity: 0; }
+    }

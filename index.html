@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>A Little Note For You</title>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+
+  </style>
+</head>
+<body>
+
+  <div class="bg-glow glow-1"></div>
+  <div class="bg-glow glow-2"></div>
+
+  <!-- 1. PASSWORD SCREEN -->
+  <div class="card" id="lockScreen">
+    <div class="lock-icon">🔒</div>
+    <h2>Only For You</h2>
+    <p class="subtitle">Yeh page password protected hai. Open karne ke liye password enter karein.</p>
+    <input type="password" id="passwordInput" placeholder="Enter password..." />
+    <button class="btn btn-primary" onclick="checkPassword()">Unlock</button>
+    <p class="error-msg" id="errorMsg"></p>
+  </div>
+
+  <!-- 2. LETTER & PROPOSAL SCREEN -->
+  <div class="card letter-card hidden" id="letterScreen">
+    <div class="letter-header">Dear Rishu,</div>
+    
+    <div class="letter-body" id="letterText">
+        Hii main tumse kaafi waqt se yek baat kehna chahta hu ye ki tum mujhe bahut acchi lagti ho me tumhe pasand karne lga hu.
+
+        
+        Sorry pta nhi jo me bol rha hu sahi bhi lg rha hai ya nhi but yaar me aapni filling share nhi krta to ye mujhe galat lg rha tha Q ki Tum mujhe is type ki ladki nhi lagti ho isliye tum pasand ho aur sach bolu to tum mujhe bahut massum lagti ho i promiss me tumhe kabhi hurt nhi karunga.
+
+
+        Kya tumbhi kuchh yesa fill karti ho agar h to bta do agar nhi to koi baat nhi mujhe tumhara faisla manjoor hai.
+
+
+        Aur h ye mt sochna ki me tumhari help krta hu to tumhe H hi bolna hai nhi yesi koi baat nhi hai tumhe mujhse koi bhi help chahiye to tum bol sakti ho.
+
+
+        Me hmesha hu yek good friend ban kr! Bs mujhe thoda waqt chahiye recover hone liye.
+
+
+        Soory Agar meri baato ka bura lga ho to.    
+    </div>
+
+    <div class="question-box" id="actionArea">
+      <p class="question-text">Do You Love ME ?</p>
+      <div class="btn-group">
+        <button class="btn btn-yes" id="yesBtn" onclick="sendResponse('YES ❤️')">Yes</button>
+        <button class="btn btn-no" id="noBtn" onclick="sendResponse('NO 🤍')">No</button>
+      </div>
+    </div>
+
+    <!-- 3. RESPONSE CONFIRMATION -->
+    <div class="result-box hidden" id="resultBox">
+      <div class="result-emoji" id="resultEmoji">✨</div>
+      <div class="result-title" id="resultTitle">Thank You!</div>
+      <p class="result-desc" id="resultDesc">Tumhara jawab mere liye bahut mayne rakhta hai.</p>
+    </div>
+  </div>
+<script src="script.js"></script>
+  <script>
+    
+  </script>
+
+</body>
+</html>
