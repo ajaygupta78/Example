@@ -66,7 +66,7 @@
       } else {
         document.getElementById("resultEmoji").textContent = "🤍";
         document.getElementById("resultTitle").textContent = "Thank You For Being Honest";
-        document.getElementById("resultDesc").textContent = "Main tumhare faisle ki poori izzat karta hoon. Apni feelings share karne ke liye Thanx.";
+        document.getElementById("resultDesc").textContent = "Sorry Please Don't say to any one (Q ki baat abhi mene kisi se bhi share nhi kiya tha).";
       }
     }
 
